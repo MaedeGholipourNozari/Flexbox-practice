@@ -1,0 +1,22 @@
+body {
+  height: 100%;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    height: 100vh;
+}
+.box{
+    align-items: stretch;
+    flex-grow: 1;
+}
+.box1{
+    background-color: aquamarine;
+}
+.box2{
+    background-color: blueviolet;
+}
+.box3{
+    background-color: chartreuse;
+}
